@@ -44,7 +44,6 @@ less / sass
 
 7. javascript / jquery
 
-`<div><div>`
 ###사용프로그램
 - coda2
 - sourceTree
@@ -53,3 +52,16 @@ less / sass
 
 ###참고
 Dash - 코딩가이드
+
+
+```html
+<div class="owl-carousel owl-theme">
+  <div> Your Content </div>
+  <div> Your Content </div>
+  <div> Your Content </div>
+  <div> Your Content </div>
+  <div> Your Content </div>
+  <div> Your Content </div>
+  <div> Your Content </div>
+</div>
+```
