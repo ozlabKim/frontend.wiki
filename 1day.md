@@ -21,23 +21,35 @@
 - 표현
 - 레이아웃
 
-3. 반응형
-* 레리아웃
+***
 
-4. git / github
+##3. 반응형
+* 레이아웃
 
-5. emmet
+***
+##4. 버전관리
+* git
+* github
 
-6. less / sass
+***
+
+##5. emmet
+
+***
+
+##6. CSS 전처리기
+less / sass
+
+***
 
 7. javascript / jquery
 
 
-사용프로그램
+###사용프로그램
 - coda2
 - sourceTree
 - MAMP
 - webStorm
 
-참고
+###참고
 Dash - 코딩가이드
