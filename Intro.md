@@ -45,16 +45,17 @@
 
 
 ##버전관리
-- git
-- [github](github.com)
+### git
+### [github](github.com)
 
 
 ##emmet
-**에밋** [emmet](http://docs.emmet.io)
-
+###에밋 [emmet](http://docs.emmet.io)
+**변환 전**
 ```html
 ul>li*3>a
 ```
+**변환 후**
 ```html
 <ul>
 	<li><a href=""></a></li>
@@ -83,12 +84,12 @@ div {
   }
 }
 ```
-- SASS/SCSS
+###SASS/SCSS
 
 
 ##JAVASCRIPT
-- Javascript
-- Jquery
+###Javascript
+###Jquery
 
 
 ##프로그램
