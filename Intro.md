@@ -6,12 +6,11 @@
 
 `HTML`은 하이퍼텍스트 마크업 언어(`HyperText Markup Language`)라는 의미의 웹 페이지를 위한 지배적인 마크업 언어다.
 
-###Part.1
+###HTML기초
 - 웹개발 환경 셋팅
 - HTML문법
 - HTML태그
 ```
-- 구조
 - 텍스트
 - 목록
 - 링크
@@ -22,13 +21,8 @@
 ````
 - 레이어 개념과 박스모델
 
-Please consider that the project is still in beta. The current status of the milestones can be found [here](https://github.com/owlcarousel2/OwlCarousel2/milestones). If you want to use the [latest development](https://github.com/owlcarousel2/OwlCarousel2/archive/develop.zip) see [building](#building).
-
-###실습
-- 예제
-
 ##CSS
-###기초
+###CSS기초
 - 기초문법
 - 선택자
 - 상속
@@ -39,12 +33,13 @@ Please consider that the project is still in beta. The current status of the mil
 - 레이아웃
 - 목록, 테이블, 폼
 
-###실습
-- 예제
+##HTML & CSS 활용법
+- 웹레이아웃 제작
 
-##반응형
+##반응형웹사이트
+- 가변그리드 & 새로운레이아웃
 - 미디어쿼리
-- 레이아웃
+- 반응형 그리드레이아웃
 
 ##버전관리
 - git
@@ -52,19 +47,24 @@ Please consider that the project is still in beta. The current status of the mil
 
 ##emmet
 
+
 ##CSS전처리기
-- less
+- LESS
 - SASS/SCSS
 
 ##JAVASCRIPT
 - Javascript
 - Jquery
 
-###준비하기
-- coda2
-- sourceTree
-- MAMP
-- webStorm
+###프로그램
+[coda2](https://panic.com/coda/)
+- 맥에서 사용하는 대표적인 에디터
+[sourceTree](https://www.atlassian.com/software/sourcetree)
+- UI형태의 버전관리프로그램
+[MAMP](https://www.mamp.info/en)
+- 로컬서버를 웹서버처럼 변환해주는 프로그램
+[webStorm](https://www.jetbrains.com/webstorm/)
 
-###참고
-Dash - 코딩가이드
+###기타프로그램
+[Dash](https://kapeli.com/dash)
+- 코딩가이드
