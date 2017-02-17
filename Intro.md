@@ -53,10 +53,9 @@
 **에밋** [emmet](http://docs.emmet.io)
 
 ```html
-div.box
-<div class="box">
-
 ul>li*3>a
+```
+```html
 <ul>
 	<li><a href=""></a></li>
 	<li><a href=""></a></li>
@@ -68,12 +67,13 @@ ul>li*3>a
 
 ##CSS전처리기
 - LESS
+**css**
 ```css
-css
 div {background-color: red;}
 div span {color: red;}
-
-Less
+```
+**Less**
+```css
 @color
 
 div {
