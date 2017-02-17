@@ -1,6 +1,6 @@
 # Front End Develop
 
-`JavaScript`, `HTML`, `CSS` 이용하여 화면설계, 구현하고 최적화된 `웹어플리케이션(웹사이트)`를 제작한다.
+`JavaScript`, `HTML`, `CSS` 이용하여 화면설계, 구현하고 최적화된 `웹어플리케이션(웹사이트)`를 제작
 
 ##HTML
 ###HTML기초
@@ -45,7 +45,7 @@
 - [github](github.com)
 
 ##emmet
-[emmet](http://docs.emmet.io)
+**에밋**[emmet](http://docs.emmet.io)
 
 ##CSS전처리기
 - LESS
