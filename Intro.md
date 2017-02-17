@@ -68,6 +68,19 @@ ul>li*3>a
 
 ##CSS전처리기
 - LESS
+```css
+css
+div {display: block;}
+div span {fons-size: 15px}
+
+Less
+div {
+  display: block;
+  span {
+    font-size: 15px;
+  }
+}
+```
 - SASS/SCSS
 
 
