@@ -90,7 +90,6 @@ div {
 - Javascript
 - Jquery
 
-***
 
 ##프로그램
 - [coda2](https://panic.com/coda/)
@@ -106,5 +105,5 @@ UI형태의 버전관리프로그램
 웹프론트개발 IDC
 
 ###기타프로그램
-[Dash](https://kapeli.com/dash)
-- 코딩가이드
+- [Dash](https://kapeli.com/dash) 
+코딩가이드
