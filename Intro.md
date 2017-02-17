@@ -45,8 +45,8 @@
 
 
 ##버전관리
-### git
-### [github](github.com)
+- git
+- [github](github.com)
 
 
 ##emmet
@@ -84,12 +84,12 @@ div {
   }
 }
 ```
-###SASS/SCSS
+- SASS/SCSS
 
 
 ##JAVASCRIPT
-###Javascript
-###Jquery
+- Javascript
+- Jquery
 
 
 ##프로그램
