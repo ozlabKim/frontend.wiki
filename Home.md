@@ -1,10 +1,19 @@
-# 프론트엔드(Front End)란?
+# Front End
 
-메인 `JavaScript` 개발을 하고 서브로 `HTML, CSS`를 할 수 있는 개발자.
+`JavaScript`, `HTML`, `CSS` 이용하여 화면설계, 구현하고 최적화된 `웹어플리케이션(웹사이트)`를 제작한다.
 
-## Owl Carousel 2 Beta
+## html
 
-Touch enabled [jQuery](https://jquery.com/) plugin that lets you create a beautiful, responsive carousel slider. **To get started, check out https://owlcarousel2.github.io/OwlCarousel2/.**
+HTML은 하이퍼텍스트 마크업 언어(HyperText Markup Language)라는 의미의 웹 페이지를 위한 지배적인 마크업 언어다.
+
+###태그
+* 구조
+- 텍스트
+- 목록
+- 링크
+- 이미지
+- 테이블
+- 폼
 
 Please consider that the project is still in beta. The current status of the milestones can be found [here](https://github.com/owlcarousel2/OwlCarousel2/milestones). If you want to use the [latest development](https://github.com/owlcarousel2/OwlCarousel2/archive/develop.zip) see [building](#building).
 
