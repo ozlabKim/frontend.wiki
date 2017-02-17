@@ -46,7 +46,7 @@
 
 ##emmet
 **에밋** [emmet](http://docs.emmet.io)
-```
+```html
 **div.box**
 <div class="box">
 
