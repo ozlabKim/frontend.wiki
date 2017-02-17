@@ -2,116 +2,63 @@
 
 `JavaScript`, `HTML`, `CSS` 이용하여 화면설계, 구현하고 최적화된 `웹어플리케이션(웹사이트)`를 제작한다.
 
-## html
+##HTML
 
-HTML은 하이퍼텍스트 마크업 언어(HyperText Markup Language)라는 의미의 웹 페이지를 위한 지배적인 마크업 언어다.
+`HTML`은 하이퍼텍스트 마크업 언어(`HyperText Markup Language`)라는 의미의 웹 페이지를 위한 지배적인 마크업 언어다.
 
 ###태그
-* 구조
+- 구조
 - 텍스트
 - 목록
 - 링크
 - 이미지
 - 테이블
 - 폼
+- 추가마크업
 
 Please consider that the project is still in beta. The current status of the milestones can be found [here](https://github.com/owlcarousel2/OwlCarousel2/milestones). If you want to use the [latest development](https://github.com/owlcarousel2/OwlCarousel2/archive/develop.zip) see [building](#building).
 
-## Quick start
+###실습
+- 예제
 
-### Install
+##CSS
+###기초
+- 기초문법
+- 선택자
+- 상속
+- 표현
+- 색상
+- 텍스트
+- 박스
+- 레이아웃
+- 목록, 테이블, 폼
 
-This package can be installed with:
+###실습
+- 예제
 
-- [npm](https://www.npmjs.com/package/owl.carousel): `npm install --save owl.carousel`
-- [bower](http://bower.io/search/?q=owl.carousel): `bower install --save owl.carousel`
+##반응형
+- 미디어쿼리
+- 레이아웃
 
-Or download the [latest release](https://github.com/OwlCarousel2/OwlCarousel2/releases).
+##버전관리
+- git
+- [github](github.com)
 
-### Load
+##emmet
 
-#### Webpack
+##CSS전처리기
+- less
+- SASS/SCSS
 
-Load the required stylesheet and JS:
+##JAVASCRIPT
+- Javascript
+- Jquery
 
-```js
-import 'owl.carousel/dist/assets/owl.carousel.css';
-import $ from 'jquery';
-import 'imports?jQuery=jquery!owl.carousel';
-```
+###준비하기
+- coda2
+- sourceTree
+- MAMP
+- webStorm
 
-#### Static HTML
-
-Put the required stylesheet at the [top](https://developer.yahoo.com/performance/rules.html#css_top) of your markup:
-
-```html
-<link rel="stylesheet" href="/node_modules/owl.carousel/dist/assets/owl.carousel.min.css" />
-```
-
-```html
-<link rel="stylesheet" href="/bower_components/owl.carousel/dist/assets/owl.carousel.min.css" />
-```
-
-**NOTE:** If you want to use the default navigation styles, you will also need to include `owl.theme.default.css`.
-
-
-Put the script at the [bottom](https://developer.yahoo.com/performance/rules.html#js_bottom) of your markup right after jQuery:
-
-```html
-<script src="/node_modules/jquery/dist/jquery.js"></script>
-<script src="/node_modules/owl.carousel/dist/owl.carousel.min.js"></script>
-```
-
-```html
-<script src="/bower_components/jquery/dist/jquery.js"></script>
-<script src="/bower_components/owl.carousel/dist/owl.carousel.min.js"></script>
-```
-
-### Usage
-
-Wrap your items (`div`, `a`, `img`, `span`, `li` etc.) with a container element (`div`, `ul` etc.). Only the class `owl-carousel` is mandatory to apply proper styles:
-
-```html
-<div class="owl-carousel owl-theme">
-  <div> Your Content </div>
-  <div> Your Content </div>
-  <div> Your Content </div>
-  <div> Your Content </div>
-  <div> Your Content </div>
-  <div> Your Content </div>
-  <div> Your Content </div>
-</div>
-```
-**NOTE:** The `owl-theme` class is optional, but without it, you will need to style navigation features on your own.
-
-
-Call the [plugin](https://learn.jquery.com/plugins/) function and your carousel is ready.
-
-```javascript
-$(document).ready(function(){
-  $('.owl-carousel').owlCarousel();
-});
-```
-
-## Documentation
-
-The documentation, included in this repo in the root directory, is built with [Assemble](http://assemble.io/) and publicly available at https://owlcarousel2.github.io/OwlCarousel2/. The documentation may also be run locally.
-
-## Building
-
-This package comes with [Grunt](http://gruntjs.com/) and [Bower](http://bower.io/). The following tasks are available:
-
-  * `default` compiles the CSS and JS into `/dist` and builds the doc.
-  * `dist` compiles the CSS and JS into `/dist` only.
-  * `watch` watches source files and builds them automatically whenever you save.
-  * `test` runs [JSHint](http://www.jshint.com/) and [QUnit](http://qunitjs.com/) tests headlessly in [PhantomJS](http://phantomjs.org/).
-
-To define which plugins are build into the distribution just edit `/_config.json` to fit your needs.
-
-## Contributing
-
-Please read [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## License
-
-The code and the documentation are released under the [MIT License](LICENSE).
+###참고
+Dash - 코딩가이드
