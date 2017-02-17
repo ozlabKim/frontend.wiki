@@ -3,9 +3,6 @@
 `JavaScript`, `HTML`, `CSS` 이용하여 화면설계, 구현하고 최적화된 `웹어플리케이션(웹사이트)`를 제작한다.
 
 ##HTML
-
-`HTML`은 하이퍼텍스트 마크업 언어(`HyperText Markup Language`)라는 의미의 웹 페이지를 위한 지배적인 마크업 언어다.
-
 ###HTML기초
 - 웹개발 환경 셋팅
 - HTML문법
@@ -37,16 +34,16 @@
 - 웹레이아웃 제작
 
 ##반응형웹사이트
-- 가변그리드 & 새로운레이아웃
+- 가변그리드 & 새로운 레이아웃
 - 미디어쿼리
-- 반응형 그리드레이아웃
+- 반응형 레이아웃
 
 ##버전관리
 - git
 - [github](github.com)
 
 ##emmet
-
+[emmet](http://docs.emmet.io)
 
 ##CSS전처리기
 - LESS
@@ -58,12 +55,16 @@
 
 ###프로그램
 [coda2](https://panic.com/coda/)
-- 맥에서 사용하는 대표적인 에디터
+맥에서 사용하는 대표적인 에디터
+
 [sourceTree](https://www.atlassian.com/software/sourcetree)
-- UI형태의 버전관리프로그램
+UI형태의 버전관리프로그램
+
 [MAMP](https://www.mamp.info/en)
-- 로컬서버를 웹서버처럼 변환해주는 프로그램
+로컬서버를 웹서버처럼 변환해주는 프로그램
+
 [webStorm](https://www.jetbrains.com/webstorm/)
+웹프론트개발 IDC
 
 ###기타프로그램
 [Dash](https://kapeli.com/dash)
