@@ -18,6 +18,7 @@
 ````
 - 레이어 개념과 박스모델
 
+
 ##CSS
 ###CSS기초
 - 기초문법
@@ -32,25 +33,30 @@
 - 레이아웃
 - 목록, 테이블, 폼
 
+
 ##HTML & CSS 활용
 - 웹레이아웃 제작
+
 
 ##반응형웹사이트
 - 가변그리드 & 새로운 레이아웃
 - 미디어쿼리
 - 반응형 레이아웃
 
+
 ##버전관리
 - git
 - [github](github.com)
 
+
 ##emmet
 **에밋** [emmet](http://docs.emmet.io)
+
 ```html
-**div.box**
+div.box
 <div class="box">
 
-**ul>li*3>a**
+ul>li*3>a
 <ul>
 	<li><a href=""></a></li>
 	<li><a href=""></a></li>
@@ -58,9 +64,12 @@
 </ul>
 
 ```
+
+
 ##CSS전처리기
 - LESS
 - SASS/SCSS
+
 
 ##JAVASCRIPT
 - Javascript
