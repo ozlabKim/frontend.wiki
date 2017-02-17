@@ -1,6 +1,6 @@
-# OwlCarousel2 is currently being transferred to a new owner
+# 프론트엔드(Front End)란?
 
-Stay tuned while the new owner sorts through some stuff. (Oh, hi, I'm [David](https://github.com/daviddeutsch)!)
+메인 `JavaScript` 개발을 하고 서브로 `HTML, CSS`를 할 수 있는 개발자.
 
 ## Owl Carousel 2 Beta
 
