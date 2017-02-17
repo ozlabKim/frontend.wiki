@@ -45,8 +45,19 @@
 - [github](github.com)
 
 ##emmet
-**에밋**[emmet](http://docs.emmet.io)
+**에밋** [emmet](http://docs.emmet.io)
+```
+**div.box**
+<div class="box">
 
+**ul>li*3>a**
+<ul>
+	<li><a href=""></a></li>
+	<li><a href=""></a></li>
+	<li><a href=""></a></li>
+</ul>
+
+```
 ##CSS전처리기
 - LESS
 - SASS/SCSS
