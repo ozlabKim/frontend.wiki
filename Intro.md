@@ -7,7 +7,10 @@
 `HTML`은 하이퍼텍스트 마크업 언어(`HyperText Markup Language`)라는 의미의 웹 페이지를 위한 지배적인 마크업 언어다.
 
 ###Part.1
-- **Day1** 웹개발 환경 셋팅
+- 웹개발 환경 셋팅
+- HTML문법
+- HTML태그
+`
 - 구조
 - 텍스트
 - 목록
@@ -16,6 +19,8 @@
 - 테이블
 - 폼
 - 추가마크업
+`
+- 레이어 개념과 박스모델
 
 Please consider that the project is still in beta. The current status of the milestones can be found [here](https://github.com/owlcarousel2/OwlCarousel2/milestones). If you want to use the [latest development](https://github.com/owlcarousel2/OwlCarousel2/archive/develop.zip) see [building](#building).
 
