@@ -70,14 +70,16 @@ ul>li*3>a
 - LESS
 ```css
 css
-div {display: block;}
-div span {fons-size: 15px}
+div {background-color: red;}
+div span {color: red;}
 
 Less
+@color
+
 div {
-  display: block;
+  background-color: @color;
   span {
-    font-size: 15px;
+    color: @color;
   }
 }
 ```
