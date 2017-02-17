@@ -56,16 +56,16 @@
 - Jquery
 
 ###프로그램
-[coda2](https://panic.com/coda/)
+- [coda2](https://panic.com/coda/)
 맥에서 사용하는 대표적인 에디터
 
-[sourceTree](https://www.atlassian.com/software/sourcetree)
+- [sourceTree](https://www.atlassian.com/software/sourcetree)
 UI형태의 버전관리프로그램
 
-[MAMP](https://www.mamp.info/en)
+- [MAMP](https://www.mamp.info/en)
 로컬서버를 웹서버처럼 변환해주는 프로그램
 
-[webStorm](https://www.jetbrains.com/webstorm/)
+- [webStorm](https://www.jetbrains.com/webstorm/)
 웹프론트개발 IDC
 
 ###기타프로그램
