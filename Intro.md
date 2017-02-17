@@ -1,4 +1,4 @@
-# Front End
+# Front End Develop
 
 `JavaScript`, `HTML`, `CSS` 이용하여 화면설계, 구현하고 최적화된 `웹어플리케이션(웹사이트)`를 제작한다.
 
@@ -6,7 +6,8 @@
 
 `HTML`은 하이퍼텍스트 마크업 언어(`HyperText Markup Language`)라는 의미의 웹 페이지를 위한 지배적인 마크업 언어다.
 
-###태그
+###Part.1
+- **Day1** 웹개발 환경 셋팅
 - 구조
 - 텍스트
 - 목록
