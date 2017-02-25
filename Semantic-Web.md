@@ -19,7 +19,7 @@ HTML으로 작성된 문서는 컴퓨터가 해석할 수 있는 메타데이터
 ```
 
 >
-<font size="6"><b>Hello</b></font>
+<font size="12"><b>Hello</b></font>
 <h1>Hello</h1>
 
 
