@@ -24,7 +24,7 @@ Heading 태그는 제목을 지정할 때 사용하며 h1에서 h6까지의 태�
 
 ##글자 형태 (Text Formatting) 태그
 ###b
->bold체를 지정한다. 제목 태그와 같이 의미론적(Semantic) 중요성의 의미는 없다.
+bold체를 지정한다. 제목 태그와 같이 의미론적(Semantic) 중요성의 의미는 없다.
 ```html
 <!DOCTYPE html>
 <html>
