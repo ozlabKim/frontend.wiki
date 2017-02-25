@@ -26,8 +26,8 @@ HTML link는 hyperlink를 의미하며 a tag가 그 역할을 담당한다.
 ```html
 <a href="http://www.google.com">URL</a>
 <a href="html/my.html">Local file</a>
-<a href="#top">fragment identifier</a>
-<a href="mailto:someone@example.com?Subject=Hello%20again">Send Mail</a>
+<a href="#top">페이지이동</a>
+<a href="mailto:someone@example.com?Subject=Hello%20again">메일</a>
 ```
 
 ##상대URL
