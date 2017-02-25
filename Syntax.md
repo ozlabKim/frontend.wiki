@@ -110,9 +110,9 @@ content를 가질 수 없는 요소를 빈 요소(Empty element or Self-Closing 
 ```
 
 ##HTML Versions
-**HTML5** 2014
-**XHTML** 2000
-**HTML 4.01** 1999
-**HTML 3.2** 1997
-**HTML 2.0** 1995
-**HTML 1991
+- **HTML5** 2014
+- **XHTML** 2000
+- **HTML 4.01** 1999
+- **HTML 3.2** 1997
+- **HTML 2.0** 1995
+- **HTML 1991
