@@ -72,6 +72,19 @@ emphasized(강조, 중요한) text를 지정한다. i tag와 동일하게 Italic
 </html>
 ```
 
+###p
+단락 (Paragraphs)을 지정한다.
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <h1>This is a heading.</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+  </body>
+</html>
+```
+
 ###small
 small text를 지정한다.
 ```html
@@ -129,21 +142,6 @@ sub 태그는 subscripted(아래에 쓰인) text를 sup 태그는 superscripted(
   </body>
 </html>
 ```
-
-##본문 태그
-###p
-단락 (Paragraphs)을 지정한다.
-```html
-<!DOCTYPE html>
-<html>
-  <body>
-    <h1>This is a heading.</h1>
-    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-  </body>
-</html>
-```
-
 ###br
 br tag는 (강제)개행 (line break)을 지정한다. br tag는 빈 요소(empty element)로 종료태그가 없다.
 ```html
@@ -249,4 +247,59 @@ HTML에서는 1개 이상의 연속된 공백(space)을 삽입하여도 1개의 
   </body>
 </html>
 ```
+
+###abbr
+약어나 머리글자를 표시하는데 사용
+(html4에서는 머리글자에 대해 별도의 <acronym> 요소를 사용했음.)
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <p><abbr title="abbreviation">abbr></abbr>의 사전적 의미는 축약어이다.</p>
+    <p><abbr title="National Aeronautics adn Space Administration">NASA</acronym>는 미국의 국가 기관으로서 우주 계획 및 장기적인 일반 항공 연구 등을 실행하고 있다.</p>
+  </body>
+</html>
+```
+
+###cite
+인용에 사용됨. 예를들어 논문, 영화, 책 등을 인용(참조)할때 사용한다.
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <p>스티브 호킹의 <cite>시간의 역사(A Brief History of Time)</cite>는 전세계적으로 1천만 부 이상 판매됐다.</p>
+  </body>
+</html>
+```
+
+###address
+페이지의 작성자에 대한 연락처 상세정보 등과 같이 매우 구체적인 용도로 사용한다.
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <address>
+      <p><a href="mailto:ozlab@vryus.net">이메일</a></p>
+      <p><a href="tel:01038806216">전화번호</a></p>
+      <p>서울특별시 금천구 가산동</p>
+    </address>
+  </body>
+</html>
+```
+
+###s
+현재 시점에서 유효하지 않거나 관련이 없는, 그러나 삭제해서는 안 되는 내용을 표시하는데 사용한다.
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <address>
+      <p>컴퓨터:</p>
+      <p><s>정가 2,000,000원</s></p>
+      <p>할인가 1,500,000원</p>
+    </address>
+  </body>
+</html>
+```
+
 
