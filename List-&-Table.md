@@ -64,6 +64,22 @@ reversed 속성을 지정하면 리스트의 순서값을 역으로 표현한다
   <li>Milk</li>
 </ol>
 ```
+###정의 목록
+- **dl** 정의 목록 표시
+- **dt** 정의할 용어
+- **dd** 정의할 설명
+```html
+<dl>
+<!DOCTYPE html>
+<html>
+  <body>
+    <dl>
+      <dt>질문</dt>
+      <dd>답</dd>
+    </dl>
+  </body>
+</html>
+```
 
 ###중첩 목록
 ```html
@@ -131,6 +147,14 @@ reversed 속성을 지정하면 리스트의 순서값을 역으로 표현한다
 - **colspan** 해당 셀이 점유하는 열의 수 지정
 - **colgroup** 셀의 넓이 지정
 
+###thead
+테이블의 머리말은 <thead>요소 안에 배치한다.
+
+###tbodu
+본문은 <tbody> 요소 안에 배치한다.
+
+###tfoot
+꼬리말은 <tfoot> 요소 안에 배치한다
 ```html
 <!DOCTYPE html>
 <html>
@@ -147,38 +171,39 @@ reversed 속성을 지정하면 리스트의 순서값을 역으로 표현한다
     </style>
   </head>
   <body>
-    <h2>Cell that spans two columns:</h2>
-    <colgroup>
-      <col width="20%">
-      <col width="30%">
-      <col width="*">
-    </colgroup>
-    <table>
-      <tr>
-        <th>Name</th>
-        <th colspan="2">Telephone</th>
-      </tr>
-      <tr>
-        <td>Bill Gates</td>
-        <td>555 77 854</td>
-        <td>555 77 855</td>
-      </tr>
-    </table>
-
-    <h2>Cell that spans two rows:</h2>
-    <table>
-      <tr>
-        <th>Name:</th>
-        <td>Bill Gates</td>
-      </tr>
-      <tr>
-        <th rowspan="2">Telephone:</th>
-        <td>555 77 854</td>
-      </tr>
-      <tr>
-        <td>555 77 855</td>
-      </tr>
-    </table>
+	<h2>Cell that spans two columns:</h2>
+	<table>
+		<colgroup>
+			<col width="20%">
+			<col width="30%">
+			<col width="*">
+		</colgroup>
+	
+		<tr>
+			<th>Name</th>
+			<th colspan="2">Telephone</th>
+		</tr>
+		<tr>
+			<td>Bill Gates</td>
+			<td>555 77 854</td>
+			<td>555 77 855</td>
+		</tr>
+	</table>
+	
+	<h2>Cell that spans two rows:</h2>
+	<table>
+		<tr>
+			<th>Name:</th>
+			<td>Bill Gates</td>
+		</tr>
+		<tr>
+			<th rowspan="2">Telephone:</th>
+			<td>555 77 854</td>
+		</tr>
+		<tr>
+			<td>555 77 855</td>
+		</tr>
+		</table>
 
 	<table>
 		<colgroup>
@@ -209,8 +234,6 @@ reversed 속성을 지정하면 리스트의 순서값을 역으로 표현한다
 			</tr>
 		</tfoot>
 	</table>
-
   </body>
 </html>
-```
 
