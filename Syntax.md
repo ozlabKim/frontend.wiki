@@ -3,7 +3,6 @@
 
 ![](http://poiemaweb.com/img/html5.png)
 
-
 * HTML5 문서는 반드시 `<!DOCTYPE html>`으로 시작하여 문서 형식(document type)을 HTML5로 지정한다.
 * 실제적인 HTML document은 2행부터 시작되는데 `<html>`과 `</html>` 사이에 기술한다.
 * `<head>`와 `</head>` 사이에는 document title, 외부파일의 참조, [metadata](https://ko.wikipedia.org/wiki/%EB%A9%94%ED%83%80%EB%8D%B0%EC%9D%B4%ED%84%B0)의 설정 등이 위치하며 이 정보들은 브라우저에 표시되지 않는다.
@@ -34,6 +33,7 @@ HTML document는 .html 확장자를 갖는 순수한 텍스트 파일이다. 따
 
 ##요소 (Element)
 HTML 요소는 시작 태그(start tag)와 종료 태그(end tag) 그리고 태그 사이에 위치한 content로 구성된다.
+
 ![](http://poiemaweb.com/img/tag.png)
 
 HTML document는 요소(Element)들의 집합으로 이루어진다.
