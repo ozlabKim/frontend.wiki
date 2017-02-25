@@ -19,7 +19,7 @@ HTML link는 hyperlink를 의미하며 a tag가 그 역할을 담당한다.
 
 - **절대 URL** 웹사이트 URL (href=”http://www.example.com/default.html”)
 - **상대 URL** 자신의 위치를 기준으로한 대상의 URL (href=”html/default.html”)
-- **fragment identifier** 페이지 내의 특정 id를 갖는 요소에의 링크 (href=”#top”)
+- **페이지이동** 페이지 내의 특정 id를 갖는 요소에의 링크 (href=”#top”)
 - **기타 프로토콜** https://, ftp://, mailto:, file:, etc..
 - **script** href=”javascript:alert(‘Hello’);”
 
