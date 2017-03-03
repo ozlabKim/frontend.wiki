@@ -150,7 +150,7 @@ reversed 속성을 지정하면 리스트의 순서값을 역으로 표현한다
 ###thead
 테이블의 머리말은 <thead>요소 안에 배치한다.
 
-###tbodu
+###tbody
 본문은 <tbody> 요소 안에 배치한다.
 
 ###tfoot
