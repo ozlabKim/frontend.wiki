@@ -2,8 +2,8 @@
 
 `JavaScript`, `HTML`, `CSS` 이용하여 화면설계, 구현하고 최적화된 `웹어플리케이션(웹사이트)`를 제작
 
-## HTML
-### HTML기초
+##HTML
+###HTML기초
 - 웹개발 환경 셋팅
 - HTML문법
 - HTML태그
