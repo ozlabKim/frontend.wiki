@@ -19,8 +19,8 @@
 - 레이어 개념과 박스모델
 
 
-##CSS
-###CSS기초
+## CSS
+### CSS기초
 - 기초문법
 - 선택자
 - 상속
@@ -34,23 +34,23 @@
 - 목록, 테이블, 폼
 
 
-##HTML & CSS 활용
+## HTML & CSS 활용
 - 웹레이아웃 제작
 
 
-##반응형웹사이트
+## 반응형웹사이트
 - 가변그리드 & 새로운 레이아웃
 - 미디어쿼리
 - 반응형 레이아웃
 
 
-##버전관리
+## 버전관리
 - git
 - [github](github.com)
 
 
-##emmet
-###에밋 [emmet](http://docs.emmet.io)
+## emmet
+### 에밋 [emmet](http://docs.emmet.io)
 **변환 전**
 ```html
 ul>li*3>a
@@ -66,7 +66,7 @@ ul>li*3>a
 ```
 
 
-##CSS전처리기
+## CSS전처리기
 ### LESS
 **css**
 ```css
@@ -87,12 +87,12 @@ div {
 - SASS/SCSS
 
 
-##JAVASCRIPT
+## JAVASCRIPT
 - Javascript
 - Jquery
 
 
-##프로그램
+## 프로그램
 - [coda2](https://panic.com/coda/)
 맥에서 사용하는 대표적인 에디터
 
@@ -105,6 +105,6 @@ UI형태의 버전관리프로그램
 - [webStorm](https://www.jetbrains.com/webstorm/)
 웹프론트개발 IDC
 
-###기타프로그램
+### 기타프로그램
 - [Dash](https://kapeli.com/dash) 
 코딩가이드
