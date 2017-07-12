@@ -1,8 +1,8 @@
-#List & Table
+# List & Table
 목록(List)와 표(Table) 형식 표현을 위한 태그
 
-##목록 (List)
-###순서없는 목록 (Unordered List)
+## 목록 (List)
+### 순서없는 목록 (Unordered List)
 ```html
 <!DOCTYPE html>
 <html>
@@ -18,7 +18,7 @@
 </html>
 ```
 
-###순서있는 목록 (Ordered List)
+### 순서있는 목록 (Ordered List)
 ```html
 <!DOCTYPE html>
 <html>
@@ -64,7 +64,7 @@ reversed 속성을 지정하면 리스트의 순서값을 역으로 표현한다
   <li>Milk</li>
 </ol>
 ```
-###정의 목록
+### 정의 목록
 - **dl** 정의 목록 표시
 - **dt** 정의할 용어
 - **dd** 정의할 설명
@@ -81,7 +81,7 @@ reversed 속성을 지정하면 리스트의 순서값을 역으로 표현한다
 </html>
 ```
 
-###중첩 목록
+### 중첩 목록
 ```html
 <!DOCTYPE html>
 <html>
@@ -103,7 +103,7 @@ reversed 속성을 지정하면 리스트의 순서값을 역으로 표현한다
 ```
 목록 태그는 네비게이션 메뉴를 만들 때 자주 사용된다.
 
-##테이블
+## 테이블
 표(table)을 만들 때 사용하는 태그이다. 과거에는 테이블 태그를 사용하여 레이아웃을 구성하기도 하였으나 모던 웹에서는 주로 공간 분할 태그인 div 태그를 사용하여 레이아웃을 구성한다.
 
 - **tr** 표 내부의 행 (table row)
@@ -147,13 +147,13 @@ reversed 속성을 지정하면 리스트의 순서값을 역으로 표현한다
 - **colspan** 해당 셀이 점유하는 열의 수 지정
 - **colgroup** 셀의 넓이 지정
 
-###thead
+### thead
 테이블의 머리말은 <thead>요소 안에 배치한다.
 
-###tbody
+### tbody
 본문은 <tbody> 요소 안에 배치한다.
 
-###tfoot
+### tfoot
 꼬리말은 <tfoot> 요소 안에 배치한다
 ```html
 <!DOCTYPE html>
