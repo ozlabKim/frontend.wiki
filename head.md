@@ -77,7 +77,7 @@ link 요소에는 외부 리소스와의 연계 정보를 정의한다. 주로 H
 <link rel="stylesheet" href="/assets/css/common.css" />
 ```
 
-###script
+### script
 script 요소에는 client-side JavaScript를 정의한다. 외부 js파일을 연계한다.
 ```html
 <script type="text/javascript" src="/assets/js/jquery-1.11.0.min.js"></script>
@@ -88,7 +88,7 @@ document.addEventListener('click', function() {
 </script>
 ```
 
-###style
+### style
 style 요소에는 css를 정의한다.
 ```css
 <style>
