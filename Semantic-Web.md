@@ -1,4 +1,4 @@
-#시맨틱 웹(Semantic Web)
+# 시맨틱 웹(Semantic Web)
 2016년 현재 전세계적으로 웹사이트는 10억개, 인터넷 사용자 수는 33억명이다.
 
 ![](http://poiemaweb.com/img/Total-number-of-Websites.png)
