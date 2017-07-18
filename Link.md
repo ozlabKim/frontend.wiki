@@ -31,12 +31,12 @@ HTML link는 hyperlink를 의미하며 a tag가 그 역할을 담당한다.
 ```
 
 ## 상대URL
-- **동일한 폴더** `<a hefr="main.html"></a>`
-- **자식 폴더** `<a hefr="main/main.html"></a>`
-- **손자 폴더** `<a hefr="home/main/main.html"></a>`
-- **부모 폴더** `<a hefr="../main.html"></a>`
-- **할아버지 폴더** `<a hefr="../../main.html"></a>`
-- **최상위 폴더** `<a hefr="/main.html"></a>`
+- **동일한 폴더** `<a href="main.html"></a>`
+- **자식 폴더** `<a href="main/main.html"></a>`
+- **손자 폴더** `<a href="home/main/main.html"></a>`
+- **부모 폴더** `<a href="../main.html"></a>`
+- **할아버지 폴더** `<a href="../../main.html"></a>`
+- **최상위 폴더** `<a href="/main.html"></a>`
 
 ## target 속성
 - **_blank** 링크를 클릭했을 때 연결문서를 새로운 윈도우나 탭에서 오픈한다
