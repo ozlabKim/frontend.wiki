@@ -1,4 +1,4 @@
-#HTML의 핵심 개념인 Hyperlink
+# HTML의 핵심 개념인 Hyperlink
 
 HyperText의 Hyper는 컴퓨터 용어로서 텍스트 등의 정보가 동일 선상에 있는 것이 아니라 다중으로 연결되어 있는 상태를 의미한다.
 
@@ -14,7 +14,7 @@ HTML link는 hyperlink를 의미하며 a tag가 그 역할을 담당한다.
 </html>
 ```
 
-##href 속성
+## href 속성
 링크의 위치를 값으로 받는다. 사용 가능한 값은 아래와 같다.
 
 - **절대 URL** 웹사이트 URL (href=”http://www.example.com/default.html”)
@@ -30,7 +30,7 @@ HTML link는 hyperlink를 의미하며 a tag가 그 역할을 담당한다.
 <a href="mailto:someone@example.com?Subject=Hello%20again">메일</a>
 ```
 
-##상대URL
+## 상대URL
 - **동일한 폴더** `<a hefr="main.html"></a>`
 - **자식 폴더** `<a hefr="main/main.html"></a>`
 - **손자 폴더** `<a hefr="home/main/main.html"></a>`
@@ -38,12 +38,12 @@ HTML link는 hyperlink를 의미하며 a tag가 그 역할을 담당한다.
 - **할아버지 폴더** `<a hefr="../../main.html"></a>`
 - **최상위 폴더** `<a hefr="/main.html"></a>`
 
-##target 속성
+## target 속성
 - **_blank** 링크를 클릭했을 때 연결문서를 새로운 윈도우나 탭에서 오픈한다
 - **_self** 링크를 클릭했을 때 연결문서를 현재 윈도우에서 오픈한다 (기본값)
 - **_parent** 링크를 클릭했을 때 연결문서를 부모(상위레벨) 윈도우에서 오픈한다
 - **_top** 링크를 클릭했을 때 연결문서를 최상위 윈도우에서 오픈한다.
 
-##디렉터리 구조
+## 디렉터리 구조
 대형 웹사이트의 경우 각 사이트의 페이지는 섹션 별로 별도 폴더에 관리하는 것이 좋다. 웹사이트에서 폴더는 디렉터리라고도 한다.
 
