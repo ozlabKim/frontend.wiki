@@ -24,7 +24,7 @@ CSS (Cascading Style Sheets)는 HTML 요소(Element)의 style(design, layout etc
 ```css
 h1, p { color: red; }
 ```
-###전체 선택자 (Universal Selector)
+### 전체 선택자 (Universal Selector)
 HTML 문서 내의 모든 요소를 선택한다. html 요소를 포함한 모든 요소가 선택된다. (head 요소도 포함된다)
 ```html
 <!DOCTYPE html>
@@ -45,7 +45,7 @@ HTML 문서 내의 모든 요소를 선택한다. html 요소를 포함한 모�
 </html>
 ```
 
-###태그 선택자 (Type Selector)
+### 태그 선택자 (Type Selector)
 지정된 태그명을 가지는 요소를 선택한다.
 ```html
 <!DOCTYPE html>
@@ -66,7 +66,7 @@ HTML 문서 내의 모든 요소를 선택한다. html 요소를 포함한 모�
 </html>
 ```
 
-###ID 선택자 (ID Selector)
+### ID 선택자 (ID Selector)
 id 속성값을 지정하여 일치하는 요소를 선택한다. id 속성값은 중복되지 않는 유일한 값이어야 한다.
 ```html
 <!DOCTYPE html>
@@ -87,7 +87,7 @@ id 속성값을 지정하여 일치하는 요소를 선택한다. id 속성값�
 </html>
 ```
 
-###클래스 선택자 (Class Selector)
+### 클래스 선택자 (Class Selector)
 class 속성값을 지정하여 일치하는 요소를 선택한다. class 속성값은 중복될 수 있는 값이다.
 ```html
 <!DOCTYPE html>
@@ -128,7 +128,7 @@ class 속성값은 복수개 지정할 수 있다.(공백으로 구분)
 </html>
 ```
 
-###속성 선택자 (Attribute Selector)
+### 속성 선택자 (Attribute Selector)
 특정 속성을 지정하여 일치하는 요소를 선택한다.
 - **선택자[속성]** 지정 속성이 포함된 요소 선택
 - **선택자[속성=”값”]** 지정 속성과 값이 일치하는 요소 선택
@@ -281,8 +281,8 @@ class 속성값은 복수개 지정할 수 있다.(공백으로 구분)
 </html>
 ```
 
-##복합 선택자 (Combinator)
-###후손 선택자 (Descendant Combinator)
+## 복합 선택자 (Combinator)
+### 후손 선택자 (Descendant Combinator)
 ![](http://poiemaweb.com/img/descendant-child.png)
 
 자신의 1 level 상위에 속하는 요소를 부모 요소, 1 level 하위에 속하는 요소를 자손 요소(자식 요소)라한다.
@@ -314,7 +314,7 @@ class 속성값은 복수개 지정할 수 있다.(공백으로 구분)
 </html>
 ```
 
-###자식 선택자 (Child Combinator)
+### 자식 선택자 (Child Combinator)
 자손 선택자는 선택자A의 모든 자식 요소 중 선택자B와 일치하는 요소를 선택한다.
 ```
 선택자A > 선택자B
@@ -340,11 +340,11 @@ class 속성값은 복수개 지정할 수 있다.(공백으로 구분)
 </html>
 ```
 
-###형제(동위) 선택자 (Sibling Combinator)
+### 형제(동위) 선택자 (Sibling Combinator)
 형제(동위) 선택자는 형제 관계(동위 관계)에서 뒤에 위치하는 요소를 선택할 때 사용한다.
 ![](http://poiemaweb.com/img/Sibling_Combinator.png)
 
-###인접 형제 선택자(Adjacent Sibling Combinator)
+### 인접 형제 선택자(Adjacent Sibling Combinator)
 선택자A의 형제 요소 중 선택자A 바로 뒤에 위치하는 선택자B 요소를 선택한다. A와 B 사이에 다른 요소가 존재하면 선택되지 않는다.
 ```
 선택자A + 선택자B
@@ -383,7 +383,7 @@ class 속성값은 복수개 지정할 수 있다.(공백으로 구분)
 </html>
 ```
 
-###일반 형제 선택자(General Sibling Combinator)
+### 일반 형제 선택자(General Sibling Combinator)
 선택자A의 형제 요소 중 선택자A 뒤에 위치하는 선택자B 요소를 모두 선택한다.
 ```
 선택자A ~ 선택자B
@@ -422,7 +422,7 @@ class 속성값은 복수개 지정할 수 있다.(공백으로 구분)
 </html>
 ```
 
-##가상 클래스 선택자 (Pseudo-Class Selector)
+## 가상 클래스 선택자 (Pseudo-Class Selector)
 가상 클래스는 요소의 특정 상태에 따라 스타일을 정의할 때 사용된다. 특정 상태란 예를 들어 다음과 같다.
 
 * 마우스가 올라와 있을때
@@ -455,7 +455,7 @@ selector:pseudo-class {
 </html>
 ```
 
-###링크 선택자(Link pseudo-classes), 동적 선택자(User action pseudo-classes)
+### 링크 선택자(Link pseudo-classes), 동적 선택자(User action pseudo-classes)
 - **:link** 선택자가 방문하지 않은 링크일 때
 - **:visited** 선택자가 방문한 링크일 때
 - **:hover** 선택자에 마우스가 올라와 있을 때
@@ -493,7 +493,7 @@ selector:pseudo-class {
 </html>
 ```
 
-###UI 요소 상태 선택자(UI element states pseudo-classes)
+### UI 요소 상태 선택자(UI element states pseudo-classes)
 - **:checked** 선택자가 체크 상태일 때
 - **:enabled** 선택자가 사용 가능한 상태일 때
 - **:disabled** 선택자가 사용 불가능한 상태일 때
@@ -526,7 +526,7 @@ selector:pseudo-class {
 </html>
 ```
 
-###구조 가상 클래스 선택자(Structural pseudo-classes)
+### 구조 가상 클래스 선택자(Structural pseudo-classes)
 - **:first-child** 선택자에 해당하는 모든 요소 중 첫번째 자식인 요소를 선택
 - **:last-child*** 선택자에 해당하는 모든 요소 중 마지막 자식인 요소를 선택
 
@@ -642,7 +642,7 @@ n은 1부터 시작하는 정수이다.
 </html>
 ```
 
-###부정 선택자(Negation pseudo-class)
+### 부정 선택자(Negation pseudo-class)
 - **:not(선택자)** 선택자에 해당하지 않는 모든 요소
 ```html
 <!DOCTYPE html>
@@ -693,7 +693,7 @@ n은 1부터 시작하는 정수이다.
 </html>
 ```
 
-##가상 요소 선택자 (Pseudo-Element Selector)
+## 가상 요소 선택자 (Pseudo-Element Selector)
 가상 요소는 요소의 특정 부분에 스타일을 적용하기 위하여 사용된다. 특정 부분이란 예를 들어 다음과 같다.
 
 * 요소의 첫글자 또는 첫줄
